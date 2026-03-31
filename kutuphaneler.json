@@ -1,0 +1,18 @@
+[
+  {
+    "ad": "huma_sunucu",
+    "aciklama": "Hüma programlama dili için hafif ve hızlı bir HTTP sunucusu kütüphanesi.",
+    "surum": "1.0.0",
+    "yazar": "Hüma Topluluğu",
+    "durum": "onaylandı",
+    "indirme_sayisi": 1200
+  },
+  {
+    "ad": "ag_istekleri",
+    "aciklama": "Kolay HTTP istekleri yapmak için tasarlanmış bir kütüphane.",
+    "surum": "1.0.0",
+    "yazar": "Hüma Topluluğu",
+    "durum": "onaylandı",
+    "indirme_sayisi": 850
+  }
+]
